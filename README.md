@@ -1,6 +1,6 @@
 # Nigeria's Health Budget: Commitments vs Cash
 
-**Day 14 of the 30 Days of Data challenge.** A Streamlit dashboard that asks: *how does health
+
 spending compare with commitments, and where does the money actually go?* It follows the money
 from **appropriation → release → utilisation** at the federal level, ranks **34 states** on
 execution, and benchmarks Nigeria against **WHO-GHED** peers.

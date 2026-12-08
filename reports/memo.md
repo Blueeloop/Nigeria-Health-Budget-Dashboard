@@ -1,7 +1,7 @@
 # Memo — Nigeria's health budget: commitments vs cash
 
 **To:** Federal Ministry of Health / Budget Office / state health commissioners  
-**From:** Data analytics (30 Days of Data, Day 14)  
+  
 **Question:** How does health spending compare with commitments, and where does the money actually go?
 
 ## Bottom line
